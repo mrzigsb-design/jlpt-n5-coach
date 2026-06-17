@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coach Japonais JLPT N5 — leçon du jour</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="jp">日本語</span> Coach N5</div>
+      <span class="badge">JLPT N5</span>
+    </div>
+
+    <header class="hero">
+      <h1>Un pas vers le JLPT N5, chaque jour 🇯🇵</h1>
+      <div class="progress">
+        <span style="width: {{ (published_count / total_days * 100) | round(0, 'floor') }}%"></span>
+      </div>
+      <p class="progress-label">{{ published_count }} / {{ total_days }} jours publiés</p>
+    </header>
+
+    {% if featured %}
+    <section class="card">
+      <span class="badge">Leçon du jour · Jour {{ featured.day }}</span>
+      <h2 style="margin-top:10px">{{ featured.title }}</h2>
+      <p class="meta" style="color:var(--muted)">{% if featured.date %}{{ featured.date }} · {% endif %}≈ {{ featured.minutes }} min</p>
+      <p><a class="btn btn-accent" href="{{ featured.path }}">Commencer la leçon →</a></p>
+    </section>
+    {% else %}
+    <p class="empty">Aucune leçon publiée pour l'instant. Reviens demain matin ! 🌅</p>
+    {% endif %}
+
+    {% if days %}
+    <section>
+      <h2 style="margin:28px 0 12px">Toutes les leçons</h2>
+      <div class="archive">
+        {% for d in days %}
+        <a href="{{ d.path }}">
+          <div class="d">Jour {{ d.day }}</div>
+          <div class="t">{{ d.title }}</div>
+          <div class="m">≈ {{ d.minutes }} min</div>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <p class="footer">頑張って！ — généré automatiquement chaque matin.</p>
+  </div>
+</body>
+</html>

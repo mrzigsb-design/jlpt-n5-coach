@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jour {{ day }} — {{ lesson.lesson_title }} · Coach N5</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="jp">日本語</span> Coach N5</div>
+      <a href="../index.html">← Accueil</a>
+    </div>
+
+    <header class="hero">
+      <span class="badge">JLPT N5 · Jour {{ day }} / {{ total_days }}</span>
+      <h1>{{ lesson.lesson_title }}</h1>
+      <p class="meta">{% if date %}{{ date }} · {% endif %}≈ {{ lesson.estimated_minutes }} min</p>
+    </header>
+
+    <section class="card">
+      <p class="intro">{{ lesson.intro }}</p>
+    </section>
+
+    {% if lesson.vocab %}
+    <section class="card">
+      <h2><span class="ico">📚</span>Vocabulaire</h2>
+      <table class="vocab">
+        <thead>
+          <tr><th>Japonais</th><th>Rōmaji</th><th>Français</th><th>Exemple</th></tr>
+        </thead>
+        <tbody>
+          {% for v in lesson.vocab %}
+          <tr>
+            <td class="jp-big">{{ v.jp }}</td>
+            <td class="romaji">{{ v.romaji }}</td>
+            <td>{{ v.fr }}</td>
+            <td class="example">
+              {% if v.example_jp %}{{ v.example_jp }}{% endif %}
+              {% if v.example_fr %}<br/>{{ v.example_fr }}{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </section>
+    {% endif %}
+
+    {% if lesson.grammar_points %}
+    <section class="card">
+      <h2><span class="ico">🧩</span>Grammaire</h2>
+      {% for g in lesson.grammar_points %}
+      <div class="grammar-point">
+        <h3>{{ g.point }}</h3>
+        <p>{{ g.explanation_fr }}</p>
+        {% if g.examples %}
+        <ul>{% for ex in g.examples %}<li>{{ ex }}</li>{% endfor %}</ul>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </section>
+    {% endif %}
+
+    {% if lesson.kanji %}
+    <section class="card">
+      <h2><span class="ico">🈶</span>Kanji</h2>
+      <div class="kanji-grid">
+        {% for k in lesson.kanji %}
+        <div class="kanji-cell">
+          <div class="char">{{ k.char }}</div>
+          <div class="readings">{{ k.readings }}</div>
+          <div class="meaning">{{ k.meaning_fr }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if lesson.exercises %}
+    <section class="card">
+      <h2><span class="ico">✍️</span>Exercices</h2>
+      <ol class="exos">
+        {% for e in lesson.exercises %}
+        <li>
+          <span class="qtype">{{ e.type }}</span>
+          <div>{{ e.q }}</div>
+          {% if e.choices %}
+          <ul class="choices">{% for c in e.choices %}<li>{{ c }}</li>{% endfor %}</ul>
+          {% endif %}
+          <details class="answer">
+            <summary>Voir la correction</summary>
+            <div class="ans">
+              <b>Réponse :</b> {{ e.answer }}
+              {% if e.explanation_fr %}<p>{{ e.explanation_fr }}</p>{% endif %}
+            </div>
+          </details>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+
+    <nav class="nav">
+      {% if prev_day %}<a href="day-{{ '%02d'|format(prev_day) }}.html">← Jour {{ prev_day }}</a>{% else %}<span></span>{% endif %}
+      {% if next_day %}<a href="day-{{ '%02d'|format(next_day) }}.html">Jour {{ next_day }} →</a>{% endif %}
+    </nav>
+
+    <p class="footer">頑張って！ — Coach Japonais N5</p>
+  </div>
+</body>
+</html>

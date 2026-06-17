@@ -1,0 +1,380 @@
+[
+  {
+    "day": 1,
+    "theme": "Hiragana — voyelles + ligne K",
+    "objectives": ["Lire/écrire あいうえお", "Lire/écrire かきくけこ"],
+    "vocab": ["あおい (bleu)", "あき (automne)", "かお (visage)", "いけ (étang)", "きく (écouter)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": []
+  },
+  {
+    "day": 2,
+    "theme": "Hiragana — lignes S et T",
+    "objectives": ["Lire/écrire さしすせそ", "Lire/écrire たちつてと"],
+    "vocab": ["すし (sushi)", "あさ (matin)", "そら (ciel)", "て (main)", "つき (lune)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [1]
+  },
+  {
+    "day": 3,
+    "theme": "Hiragana — lignes N et H",
+    "objectives": ["Lire/écrire なにぬねの", "Lire/écrire はひふへほ"],
+    "vocab": ["なに (quoi)", "ねこ (chat)", "はな (fleur/nez)", "ほし (étoile)", "ふね (bateau)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [1, 2]
+  },
+  {
+    "day": 4,
+    "theme": "Hiragana — lignes M et Y",
+    "objectives": ["Lire/écrire まみむめも", "Lire/écrire やゆよ"],
+    "vocab": ["みみ (oreille)", "むし (insecte)", "やま (montagne)", "ゆき (neige)", "よる (nuit)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [2, 3]
+  },
+  {
+    "day": 5,
+    "theme": "Hiragana — lignes R et W + ん",
+    "objectives": ["Lire/écrire らりるれろ", "Lire/écrire わをん"],
+    "vocab": ["さる (singe)", "とり (oiseau)", "わたし (moi/je)", "ほん (livre)", "みせ (magasin)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [3, 4]
+  },
+  {
+    "day": 6,
+    "theme": "Hiragana — dakuten et handakuten (が ざ だ ば ぱ)",
+    "objectives": ["Lire les sons voisés が/ざ/だ/ば", "Lire les sons ぱ"],
+    "vocab": ["がっこう (école)", "かぞく (famille)", "でんわ (téléphone)", "ばす (bus)", "ぱん (pain)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [1, 2, 3, 4, 5]
+  },
+  {
+    "day": 7,
+    "theme": "Hiragana — combinaisons (yōon), っ et voyelles longues + salutations",
+    "objectives": ["Lire きゃ/しゃ/ちゃ etc.", "Comprendre le っ (sokuon) et les voyelles longues"],
+    "vocab": ["こんにちは (bonjour)", "ありがとう (merci)", "がっこう (école)", "きょう (aujourd'hui)", "しゃしん (photo)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [5, 6]
+  },
+  {
+    "day": 8,
+    "theme": "Katakana — ア à ソ",
+    "objectives": ["Lire/écrire アイウエオ カ-コ サ-ソ", "Reconnaître les emprunts en katakana"],
+    "vocab": ["アイス (glace)", "カメラ (appareil photo)", "コーヒー (café)", "ケーキ (gâteau)", "スキー (ski)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [6, 7]
+  },
+  {
+    "day": 9,
+    "theme": "Katakana — タ à ホ",
+    "objectives": ["Lire/écrire タ-ト ナ-ノ ハ-ホ", "Lire des mots étrangers courants"],
+    "vocab": ["テレビ (télévision)", "ノート (cahier)", "ホテル (hôtel)", "ナイフ (couteau)", "テスト (test)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [8]
+  },
+  {
+    "day": 10,
+    "theme": "Katakana — マ à ン + dakuten et combinaisons",
+    "objectives": ["Lire/écrire マ-モ ヤ-ヨ ラ-ロ ワ ヲ ン", "Lire les katakana voisés et combinés"],
+    "vocab": ["メール (e-mail)", "ラジオ (radio)", "レストラン (restaurant)", "パン (pain)", "ジュース (jus)"],
+    "grammar": [],
+    "kanji": [],
+    "review_of_days": [8, 9]
+  },
+  {
+    "day": 11,
+    "theme": "Grammaire — です / じゃないです et la particule は (se présenter)",
+    "objectives": ["Construire X は Y です", "Nier avec X は Y じゃないです", "Se présenter simplement"],
+    "vocab": ["わたし (je/moi)", "がくせい (étudiant)", "せんせい (professeur)", "なまえ (nom/prénom)", "にほんじん (Japonais·e)"],
+    "grammar": ["X は Y です (X est Y)", "X は Y じゃないです (X n'est pas Y)", "はじめまして / どうぞよろしく"],
+    "kanji": [],
+    "review_of_days": [7, 10]
+  },
+  {
+    "day": 12,
+    "theme": "Grammaire — これ / それ / あれ / どれ et この / その / あの",
+    "objectives": ["Désigner des objets proches/éloignés", "Poser « qu'est-ce que c'est ? »"],
+    "vocab": ["これ (ceci)", "それ (cela)", "あれ (cela là-bas)", "なん/なに (quoi)", "ほん (livre)"],
+    "grammar": ["これ/それ/あれ + です", "この/その/あの + nom", "これは なんですか。"],
+    "kanji": [],
+    "review_of_days": [11]
+  },
+  {
+    "day": 13,
+    "theme": "Nombres 1–10 puis 100, 1000 + prix",
+    "objectives": ["Compter de 1 à 10", "Lire les centaines et milliers", "Demander/dire un prix"],
+    "vocab": ["いち (1)", "じゅう (10)", "ひゃく (100)", "せん (1000)", "えん (yen)"],
+    "grammar": ["～は いくらですか。 (combien coûte ~ ?)", "Lecture des grands nombres"],
+    "kanji": [],
+    "review_of_days": [11, 12]
+  },
+  {
+    "day": 14,
+    "theme": "Grammaire — la particule か (question) et も (aussi)",
+    "objectives": ["Transformer une phrase en question avec か", "Répondre はい/いいえ", "Utiliser も (aussi)"],
+    "vocab": ["はい (oui)", "いいえ (non)", "～も (aussi)", "ともだち (ami)", "かいしゃいん (employé)"],
+    "grammar": ["Phrase + か = question", "はい、そうです / いいえ、ちがいます", "X も Y です (X aussi est Y)"],
+    "kanji": [],
+    "review_of_days": [11, 12]
+  },
+  {
+    "day": 15,
+    "theme": "Grammaire — la particule の (possession) + famille",
+    "objectives": ["Relier deux noms avec の", "Parler de sa famille"],
+    "vocab": ["かぞく (famille)", "ちち (mon père)", "はは (ma mère)", "あに (grand frère)", "いもうと (petite sœur)"],
+    "grammar": ["A の B (le B de A)", "わたしの なまえ (mon nom)", "にほんごの ほん (livre de japonais)"],
+    "kanji": [],
+    "review_of_days": [11, 13]
+  },
+  {
+    "day": 16,
+    "theme": "Adjectifs en -い",
+    "objectives": ["Utiliser les adjectifs en -い", "Former la négation -くないです"],
+    "vocab": ["おおきい (grand)", "ちいさい (petit)", "たかい (cher/haut)", "やすい (bon marché)", "おいしい (délicieux)"],
+    "grammar": ["X は [adj-い] です", "Négation : -い → -くないです (たかい→たかくないです)", "Adjectif + nom (おおきい いえ)"],
+    "kanji": [],
+    "review_of_days": [12, 13]
+  },
+  {
+    "day": 17,
+    "theme": "Adjectifs en -な",
+    "objectives": ["Utiliser les adjectifs en -な", "Différencier adjectifs -い et -な"],
+    "vocab": ["きれい (joli/propre)", "げんき (en forme)", "ゆうめい (célèbre)", "しずか (calme)", "にぎやか (animé)"],
+    "grammar": ["X は [adj-な] です", "Négation : ～じゃないです", "Adjectif-な + な + nom (きれいな はな)"],
+    "kanji": [],
+    "review_of_days": [16]
+  },
+  {
+    "day": 18,
+    "theme": "Verbes — forme ます et la particule を (COD)",
+    "objectives": ["Utiliser la forme polie -ます", "Marquer l'objet avec を"],
+    "vocab": ["たべます (manger)", "のみます (boire)", "みます (regarder)", "よみます (lire)", "ごはん (riz/repas)"],
+    "grammar": ["X を [verbe]ます", "Négation : -ません (たべません)", "ごはんを たべます。"],
+    "kanji": [],
+    "review_of_days": [15, 16, 17]
+  },
+  {
+    "day": 19,
+    "theme": "Verbes de déplacement + particules に / へ (direction)",
+    "objectives": ["Exprimer une destination avec に/へ", "Conjuguer いきます/きます/かえります"],
+    "vocab": ["いきます (aller)", "きます (venir)", "かえります (rentrer)", "がっこう (école)", "うち (maison)"],
+    "grammar": ["[lieu] に/へ いきます", "Négation : いきません", "うちへ かえります。"],
+    "kanji": [],
+    "review_of_days": [18]
+  },
+  {
+    "day": 20,
+    "theme": "Particule で (lieu d'action, moyen) + verbes en します",
+    "objectives": ["Indiquer le lieu d'une action avec で", "Indiquer un moyen avec で"],
+    "vocab": ["べんきょうします (étudier)", "しごとします (travailler)", "でんしゃ (train)", "うち (maison)", "としょかん (bibliothèque)"],
+    "grammar": ["[lieu] で [verbe] (action dans un lieu)", "[moyen] で いきます (でんしゃで いきます)", "としょかんで べんきょうします。"],
+    "kanji": [],
+    "review_of_days": [18, 19]
+  },
+  {
+    "day": 21,
+    "theme": "L'heure + la particule に (moment)",
+    "objectives": ["Lire l'heure (時・分)", "Situer une action dans le temps avec に"],
+    "vocab": ["いま (maintenant)", "じ (heure)", "ふん/ぷん (minute)", "ごぜん (matin/AM)", "ごご (après-midi/PM)"],
+    "grammar": ["なんじですか。 (quelle heure est-il ?)", "[heure] に [verbe] (7じに おきます)", "はん (et demie)"],
+    "kanji": [],
+    "review_of_days": [13, 20]
+  },
+  {
+    "day": 22,
+    "theme": "Jours de la semaine et repères temporels",
+    "objectives": ["Nommer les jours en ～曜日", "Utiliser きのう/きょう/あした"],
+    "vocab": ["げつようび (lundi)", "きんようび (vendredi)", "きのう (hier)", "きょう (aujourd'hui)", "あした (demain)"],
+    "grammar": ["なんようびですか。 (quel jour ?)", "[jour] に [verbe]", "まいにち (tous les jours)"],
+    "kanji": [],
+    "review_of_days": [21]
+  },
+  {
+    "day": 23,
+    "theme": "Passé poli — ました / ませんでした",
+    "objectives": ["Conjuguer les verbes au passé poli", "Distinguer affirmatif/négatif passé"],
+    "vocab": ["たべました (ai mangé)", "みました (ai vu)", "いきました (suis allé)", "しました (ai fait)", "ばんごはん (dîner)"],
+    "grammar": ["-ます → -ました (passé)", "-ません → -ませんでした (passé négatif)", "きのう えいがを みました。"],
+    "kanji": [],
+    "review_of_days": [18, 19, 22]
+  },
+  {
+    "day": 24,
+    "theme": "Invitations — ～ませんか / ～ましょう",
+    "objectives": ["Proposer poliment avec ～ませんか", "Suggérer avec ～ましょう"],
+    "vocab": ["いっしょに (ensemble)", "えいが (film)", "こうえん (parc)", "おちゃ (thé)", "たべます (manger)"],
+    "grammar": ["[verbe]ませんか (et si on... ?)", "[verbe]ましょう (faisons...)", "いっしょに ごはんを たべませんか。"],
+    "kanji": [],
+    "review_of_days": [18, 23]
+  },
+  {
+    "day": 25,
+    "theme": "Existence — あります / います + positions",
+    "objectives": ["Dire qu'une chose/personne existe (あります/います)", "Situer avec うえ/した/なか etc."],
+    "vocab": ["あります (il y a — objets)", "います (il y a — êtres vivants)", "うえ (sur)", "した (sous)", "なか (dans)"],
+    "grammar": ["[lieu] に [chose] が あります", "[lieu] に [personne/animal] が います", "つくえの うえに ほんが あります。"],
+    "kanji": [],
+    "review_of_days": [15, 20]
+  },
+  {
+    "day": 26,
+    "theme": "Kanji — chiffres 一 二 三 四 五",
+    "objectives": ["Lire/écrire 一二三四五", "Associer lecture on/kun et sens"],
+    "vocab": ["一 (いち/un)", "二 (に/deux)", "三 (さん/trois)", "四 (し・よん/quatre)", "五 (ご/cinq)"],
+    "grammar": [],
+    "kanji": ["一 (いち)", "二 (に)", "三 (さん)", "四 (し/よん)", "五 (ご)"],
+    "review_of_days": [13]
+  },
+  {
+    "day": 27,
+    "theme": "Kanji — chiffres 六 七 八 九 十 + 百 千",
+    "objectives": ["Lire/écrire 六七八九十", "Lire 百 (cent) et 千 (mille)"],
+    "vocab": ["六 (ろく/six)", "七 (なな/sept)", "八 (はち/huit)", "十 (じゅう/dix)", "百 (ひゃく/cent)"],
+    "grammar": [],
+    "kanji": ["六 (ろく)", "七 (しち/なな)", "八 (はち)", "九 (きゅう/く)", "十 (じゅう)", "百 (ひゃく)", "千 (せん)"],
+    "review_of_days": [26]
+  },
+  {
+    "day": 28,
+    "theme": "Kanji — jours de la semaine 日 月 火 水 木 金 土",
+    "objectives": ["Lire les kanji des jours", "Relier aux ～曜日 vus en hiragana"],
+    "vocab": ["日 (にち/jour)", "月 (げつ/lune・lundi)", "水 (すい/eau・mercredi)", "金 (きん/or・vendredi)", "土 (ど/terre・samedi)"],
+    "grammar": [],
+    "kanji": ["日 (にち/ひ)", "月 (げつ/つき)", "火 (か/ひ)", "水 (すい/みず)", "木 (もく/き)", "金 (きん/かね)", "土 (ど/つち)"],
+    "review_of_days": [22, 27]
+  },
+  {
+    "day": 29,
+    "theme": "Forme en て + ～てください",
+    "objectives": ["Comprendre la forme en て", "Demander poliment avec ～てください"],
+    "vocab": ["まって (attends)", "みて (regarde)", "きいて (écoute)", "かいて (écris)", "ゆっくり (lentement)"],
+    "grammar": ["Formation de la forme en て (verbes courants)", "[verbe-て] ください (s'il vous plaît, faites...)", "もういちど いってください。"],
+    "kanji": [],
+    "review_of_days": [18, 23]
+  },
+  {
+    "day": 30,
+    "theme": "～ています (action en cours)",
+    "objectives": ["Exprimer une action en cours", "Décrire ce qu'on fait maintenant"],
+    "vocab": ["たべています (en train de manger)", "よんでいます (en train de lire)", "みています (en train de regarder)", "いま (maintenant)", "なに (quoi)"],
+    "grammar": ["[verbe-て] います (être en train de)", "いま なにを していますか。", "おんがくを きいています。"],
+    "kanji": [],
+    "review_of_days": [29]
+  },
+  {
+    "day": 31,
+    "theme": "Exprimer un désir — ～たいです",
+    "objectives": ["Dire ce qu'on veut faire avec ～たいです", "Nuancer (négatif ～たくないです)"],
+    "vocab": ["いきたい (vouloir aller)", "たべたい (vouloir manger)", "みたい (vouloir voir)", "やすみたい (vouloir se reposer)", "りょこう (voyage)"],
+    "grammar": ["[verbe-base ます] → ～たいです", "Négatif : ～たくないです", "にほんへ いきたいです。"],
+    "kanji": [],
+    "review_of_days": [19, 24]
+  },
+  {
+    "day": 32,
+    "theme": "Goûts — すき / きらい et la particule が",
+    "objectives": ["Exprimer ses goûts avec すき/きらい", "Utiliser が pour le sujet/objet de préférence"],
+    "vocab": ["すき (aimer)", "きらい (ne pas aimer)", "だいすき (adorer)", "やさい (légume)", "おんがく (musique)"],
+    "grammar": ["X は Y が すきです", "X は Y が きらいです", "わたしは おんがくが すきです。"],
+    "kanji": [],
+    "review_of_days": [16, 17]
+  },
+  {
+    "day": 33,
+    "theme": "Capacités — じょうず / へた et できます",
+    "objectives": ["Dire qu'on est bon/mauvais à qqch", "Exprimer la capacité avec できます"],
+    "vocab": ["じょうず (doué)", "へた (mauvais)", "できます (pouvoir/savoir faire)", "りょうり (cuisine)", "うんてん (conduite)"],
+    "grammar": ["X は Y が じょうず/へた です", "X は Y が できます", "にほんごが すこし できます。"],
+    "kanji": [],
+    "review_of_days": [32]
+  },
+  {
+    "day": 34,
+    "theme": "Comparaisons — より / のほうが / いちばん",
+    "objectives": ["Comparer deux choses", "Exprimer le superlatif avec いちばん"],
+    "vocab": ["より (que, comparatif)", "ほう (côté)", "いちばん (le plus)", "ふゆ (hiver)", "なつ (été)"],
+    "grammar": ["A は B より [adj] です", "A のほうが B より [adj] です", "～の なかで X が いちばん [adj] です"],
+    "kanji": [],
+    "review_of_days": [16, 17]
+  },
+  {
+    "day": 35,
+    "theme": "から / まで (de... à) et から (parce que)",
+    "objectives": ["Indiquer un point de départ/arrivée (temps, lieu)", "Donner une raison avec から"],
+    "vocab": ["から (depuis/parce que)", "まで (jusqu'à)", "あさ (matin)", "ばん (soir)", "やすみ (congé/repos)"],
+    "grammar": ["[début] から [fin] まで (9じから 5じまで)", "Phrase + から (raison)", "あついですから、みずを のみます。"],
+    "kanji": [],
+    "review_of_days": [21, 22]
+  },
+  {
+    "day": 36,
+    "theme": "Kanji — 人 大 小 中 山 川",
+    "objectives": ["Lire/écrire 人大小中山川", "Reconnaître ces kanji dans des mots"],
+    "vocab": ["人 (ひと/personne)", "大きい (おおきい/grand)", "小さい (ちいさい/petit)", "山 (やま/montagne)", "川 (かわ/rivière)"],
+    "grammar": [],
+    "kanji": ["人 (じん/ひと)", "大 (だい/おお)", "小 (しょう/ちい)", "中 (ちゅう/なか)", "山 (さん/やま)", "川 (せん/かわ)"],
+    "review_of_days": [16, 28]
+  },
+  {
+    "day": 37,
+    "theme": "Kanji — 上 下 左 右 前 後",
+    "objectives": ["Lire/écrire les kanji de position et de direction", "Relier aux mots de position vus en hiragana"],
+    "vocab": ["上 (うえ/dessus)", "下 (した/dessous)", "左 (ひだり/gauche)", "右 (みぎ/droite)", "前 (まえ/devant)"],
+    "grammar": [],
+    "kanji": ["上 (じょう/うえ)", "下 (か/した)", "左 (さ/ひだり)", "右 (う/みぎ)", "前 (ぜん/まえ)", "後 (ご/うしろ)"],
+    "review_of_days": [25, 36]
+  },
+  {
+    "day": 38,
+    "theme": "Compteurs — 人 個 枚 本 + l'âge ～さい",
+    "objectives": ["Compter des personnes (にん) et objets", "Dire un âge avec ～さい"],
+    "vocab": ["ひとり (1 personne)", "ふたり (2 personnes)", "～まい (objets plats)", "～ほん/ぼん (objets longs)", "～さい (âge)"],
+    "grammar": ["Compteur de personnes : ひとり、ふたり、さんにん…", "～まい (feuilles), ～ほん (bouteilles)", "なんさいですか。 (quel âge ?)"],
+    "kanji": [],
+    "review_of_days": [13, 26]
+  },
+  {
+    "day": 39,
+    "theme": "Révision — bases et présentations (jours 11–17)",
+    "objectives": ["Réviser です/は/の et les adjectifs", "Consolider これ/それ/あれ et les nombres"],
+    "vocab": ["わたし (je)", "これ (ceci)", "おおきい (grand)", "きれい (joli)", "いくら (combien)"],
+    "grammar": ["X は Y です / じゃないです", "A の B", "Adjectifs -い et -な (récapitulatif)"],
+    "kanji": [],
+    "review_of_days": [11, 12, 13, 14, 15, 16, 17]
+  },
+  {
+    "day": 40,
+    "theme": "Révision — verbes et forme en て (jours 18–31)",
+    "objectives": ["Réviser ます/ました et を/に/へ/で", "Consolider la forme en て, ～ています, ～たいです"],
+    "vocab": ["たべます (manger)", "いきます (aller)", "みて (regarde)", "しています (être en train de)", "いきたい (vouloir aller)"],
+    "grammar": ["Conjugaisons polies : -ます/-ません/-ました/-ませんでした", "～てください / ～ています", "～たいです"],
+    "kanji": [],
+    "review_of_days": [18, 19, 20, 21, 23, 24, 29, 30, 31]
+  },
+  {
+    "day": 41,
+    "theme": "Révision — kanji et compteurs (jours 26–38)",
+    "objectives": ["Réviser les 30+ premiers kanji N5", "Consolider les compteurs et l'âge"],
+    "vocab": ["一 (いち)", "日 (にち)", "人 (ひと)", "山 (やま)", "上 (うえ)"],
+    "grammar": ["Lecture des kanji des nombres et des jours", "Compteurs : にん、まい、ほん、さい"],
+    "kanji": ["一", "二", "三", "日", "月", "人", "大", "小", "山", "川", "上", "下"],
+    "review_of_days": [26, 27, 28, 36, 37, 38]
+  },
+  {
+    "day": 42,
+    "theme": "Synthèse N5 — mini-test blanc",
+    "objectives": ["S'auto-évaluer sur tout le programme", "Identifier les points à retravailler"],
+    "vocab": ["こんにちは (bonjour)", "ありがとう (merci)", "わたし (je)", "すき (aimer)", "いちばん (le plus)"],
+    "grammar": ["Mélange : particules は/が/を/に/へ/で/の", "Verbes (présent/passé/て-forme/たい)", "Adjectifs, comparaisons, existence"],
+    "kanji": ["一", "十", "日", "月", "人", "大", "山", "上", "下", "中"],
+    "review_of_days": [39, 40, 41]
+  }
+]
